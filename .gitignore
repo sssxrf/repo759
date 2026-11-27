@@ -48,6 +48,16 @@
 /HW05/*.py
 /HW05/*.pdf
 /HW05/*.txt
+/HW06/task1
+/HW06/task2
+/HW06/*.exe
+/HW06/*.out
+/HW06/*.err
+/HW06/docs/
+/HW06/*.sh
+/HW06/*.py
+/HW06/*.pdf
+/HW06/*.txt
 
 # Local assistant notes
 CLAUDE.md
