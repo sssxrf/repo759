@@ -58,6 +58,18 @@
 /HW06/*.py
 /HW06/*.pdf
 /HW06/*.txt
+/HW07/task1
+/HW07/task2
+/HW07/hw06_task1
+/HW07/*.exe
+/HW07/*.out
+/HW07/*.err
+/HW07/doc/
+/HW07/*.sh
+/HW07/*.py
+/HW07/*.pdf
+/HW07/*.txt
 
 # Local assistant notes
 CLAUDE.md
+/FinalExam
